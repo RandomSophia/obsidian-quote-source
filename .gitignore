@@ -1,0 +1,6 @@
+/local-baseline/
+.DS_Store
+*.app/
+.env*
+data.json
+data.sync-conflict-*

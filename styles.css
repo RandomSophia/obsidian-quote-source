@@ -1,0 +1,9 @@
+/* Match only the italic wiki-link source line; preserve ordinary quote emphasis. */
+.markdown-rendered blockquote em:has(> a.internal-link),
+.markdown-preview-view blockquote em:has(> a.internal-link),
+.markdown-reading-view blockquote em:has(> a.internal-link) { display:block !important; text-align:right !important; font-size:.8em !important; font-style:italic !important; opacity:.78 !important; margin-top:2px !important; }
+/* Alignment belongs to inline attribution text, never a reusable CM line. */
+.markdown-source-view.mod-cm6 .cm-line.quote-source-line { text-align:inherit; }
+.markdown-source-view.mod-cm6 .quote-source-inline { display:inline-block; box-sizing:border-box; text-align:right; text-indent:0; vertical-align:top; white-space:normal; overflow-wrap:anywhere; }
+.markdown-source-view.mod-cm6 .quote-source-inline .quote-source-text { opacity:.78; font-style:italic; transition:none; }
+.quote-source-css-probe { --quote-source-css-ready: 1; }
